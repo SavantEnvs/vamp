@@ -1,0 +1,9 @@
+project: savantenvs/vamp
+target: fuzz_polytope
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_polytope/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_polytope
+    libfuzzer: true
+    timeout: 30

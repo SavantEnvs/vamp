@@ -1,0 +1,9 @@
+project: savantenvs/vamp
+target: fuzz_capt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_capt/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_capt
+    libfuzzer: true
+    timeout: 30

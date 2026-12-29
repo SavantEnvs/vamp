@@ -1,0 +1,9 @@
+project: savantenvs/vamp
+target: fuzz_aorrtc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_aorrtc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_aorrtc
+    libfuzzer: true
+    timeout: 30
